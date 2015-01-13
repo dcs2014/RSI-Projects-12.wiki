@@ -13,8 +13,8 @@ Additionally, histrory of navigated pages and folders is maintained.
 
 Application GUI has the following structure
 
-* upper toolstrip.
-* Folder/Files paths.
+* upper toolstrip - functionality of Commanline component.
+* Folder/Files paths - with two main view Folder view and File view.
 * right panel - with tabbed webbrowser or CMD windows.
 * left panel - with Folders or Taskbar components.
 * application statusbar.

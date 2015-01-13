@@ -9,8 +9,6 @@ Application main window has been presented below
 
 [[images/tbv.png]]
 
-Additionally, history of navigated pages and folders is maintained.
-
 Application GUI has the following structure
 
 * upper toolstrip - functionality of Commanline component.

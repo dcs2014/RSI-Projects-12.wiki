@@ -44,7 +44,11 @@ Taskbar component view has been presented below
 Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the histroy list that saves directories that were opened in the component.
 
 ## Commandline component
-After starting CMD utility, it is possible to run commands. CMD window starts after selecting proper button on the toolstrip. Command line working directory is synchronized with Folder/Files view. Command utility starts command line window (left button on toolstrip). Component has two panes. Upper pane displays CMD utility (command line window). Lower pane displays panel with text edit component that displays and logs content of the CMD window or is the viewer of the selected text files. Statusbar has two buttons - dw, up that show/hide upper or lower pane.
+After starting CMD utility, it is possible to run commands. CMD window starts after selecting proper button on the toolstrip. Command line working directory is synchronized with Folder/Files view. Command utility starts command line window (left button on toolstrip). Component has two panes
+* Upper pane displays CMD utility (command line window). 
+* Lower pane displays panel with text edit component that displays and logs content of the CMD window or is the viewer of the selected text files. 
+
+Statusbar has two buttons - dw, up that show/hide upper or lower pane.
 
 * Taskbar button shows/hides left application panel (with taskbar or folder component).
 
@@ -52,7 +56,7 @@ Commandline component view after starting CMD window and executig dir command ha
 
 [[images/cmd.png]]
 
-In commanline mode, selection of required folder is possible, synchornization with commandline working directory may be peformed. Bolow, the CMD view with Folders view in left panel.
+In commandline mode, selection of required folder is possible, synchronization with commandline working directory may be peformed. Bolow, the CMD view with Folders view in left panel.
 
 [[images/fld.png]]
 

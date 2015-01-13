@@ -5,6 +5,12 @@ The administration projects that are designed from three main components
 - taskbar utility for launching executables and navigation through directory tree.
 - folder utility for navigation through directory structure.
 
+Application main window has been presented below
+
+[[images/tbv.png]]
+
+
+
 The administration projects that are designed to extend and simplify command line usage. The application runs in two main modes
 
 * command line mode,
@@ -22,7 +28,7 @@ Taskbar utility provides access to folder tree navigation with direct launching 
 
 Taskbar component view has been presented below
 
-[[images/tbv.png]]
+[[images/acp.png]]
 
 
 

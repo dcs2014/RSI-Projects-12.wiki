@@ -52,7 +52,7 @@ Statusbar has two buttons - dw, up that show/hide upper or lower pane.
 
 * Taskbar button shows/hides left application panel (with taskbar or folder component).
 
-Commandline component view after starting CMD window and executig dir command has been presented below
+Commandline component view after starting CMD window and executing dir command has been presented below
 
 [[images/cmd.png]]
 

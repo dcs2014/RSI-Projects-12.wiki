@@ -39,6 +39,8 @@ Folder component displays history of navigation in the listbox view. All visited
 
 Webbrowser component view has been presented below
 
+![](images\\wb.png)
+
 
 
 

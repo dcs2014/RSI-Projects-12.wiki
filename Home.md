@@ -7,8 +7,8 @@ The administration projects that are designed from three main components
 
 The administration projects that are designed to extend and simplify command line usage. The application runs in two main modes
 
-command line mode,
-web browser mode.
+* command line mode,
+* web browser mode.
 Additionally, histrory of navigated pages and folder is maintained.
 
 In command line mode there are two views - taskbar view and folders view.
@@ -16,9 +16,9 @@ In command line mode there are two views - taskbar view and folders view.
 ## Taskbar component
 Taskbar utility provides access to folder tree navigation with direct launching of executable files (it means exe, bat files).
 
-selecting exe or bat files - runs these files.
-Up - navigation to the parent directory.
-Synchronize - changes the CMD working directory to the folder selected in Folders/File component or Taskbar component.
+* selecting exe or bat files - runs these files.
+* Up - navigation to the parent directory.
+* Synchronize - changes the CMD working directory to the folder selected in Folders/File component or Taskbar component.
 
 ## Folder tree component
 Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the histroy list that saves directories that were opened in the component.

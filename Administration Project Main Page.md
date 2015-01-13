@@ -9,7 +9,7 @@ Application main window has been presented below
 
 [[images/tbv.png]]
 
-Additionally, histrory of navigated pages and folders is maintained.
+Additionally, history of navigated pages and folders is maintained.
 
 Application GUI has the following structure
 

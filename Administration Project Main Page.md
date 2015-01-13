@@ -23,7 +23,8 @@ The administration projects that are designed to extend and simplify command lin
 
 * command line mode,
 * web browser mode.
-Additionally, histrory of navigated pages and folder is maintained.
+
+The application stores the history of navigated pages and folders, that pages and files may be easily navigated when needed.
 
 In command line mode there are two views - taskbar view and folders view.
 

@@ -20,6 +20,12 @@ Taskbar utility provides access to folder tree navigation with direct launching 
 * Up - navigation to the parent directory.
 * Synchronize - changes the CMD working directory to the folder selected in Folders/File component or Taskbar component.
 
+Taskbar component view has been presented below
+
+[[images/tbv.png]]
+
+
+
 ## Folder tree component
 Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the histroy list that saves directories that were opened in the component.
 

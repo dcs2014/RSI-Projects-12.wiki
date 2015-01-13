@@ -5,6 +5,12 @@ The administration projects that are designed from three main components
 - taskbar utility for launching executables and navigation through directory tree.
 - folder utility for navigation through directory structure.
 
+Application main window has been presented below
+
+[[images/tbv.png]]
+
+
+
 The administration projects that are designed to extend and simplify command line usage. The application runs in two main modes
 
 * command line mode,
@@ -20,11 +26,26 @@ Taskbar utility provides access to folder tree navigation with direct launching 
 * Up - navigation to the parent directory.
 * Synchronize - changes the CMD working directory to the folder selected in Folders/File component or Taskbar component.
 
+Taskbar component view has been presented below
+
+[[images/acp.png]]
+
+
+
 ## Folder tree component
 Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the histroy list that saves directories that were opened in the component.
 
 ## Commandline component
 After starting CMD utility, it is possible to run commands. CMD window starts after selecting proper button on the toolstrip. Command line working directory is synchronized with Folder/Files view. Command utility starts command line window (left button on toolstrip). Component has two panes. Upper pane displays CMD utility (command line window). Lower pane displays panel with text edit component that displays and logs content of the CMD window or is the viewer of the selected text files. Statusbar has two buttons - dw, up that show/hide upper or lower pane.
+
+* Taskbar button shows/hides left application panel (with taskbar or folder component).
+
+Commandline component view after starting CMD window and executig dir command has been presented below
+
+[[images/cmd.png]]
+
+
+
 
 ## Webbrowser component
 In browser mode, the navigation through internet sites is possible in tabbed enviroment. HTML page source viewer is appended, the component displays HTML source of the selected in web browser internet site. Additionaly, simple edition of the HTML page is possible by changing the source code.

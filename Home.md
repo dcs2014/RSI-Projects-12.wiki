@@ -29,18 +29,17 @@ After starting CMD utility, it is possible to run commands. CMD window starts af
 ## Webbrowser component
 In browser mode, the navigation through internet sites is possible in tabbed enviroment. HTML page source viewer is appended, the component displays HTML source of the selected in web browser internet site. Additionaly, simple edition of the HTML page is possible by changing the source code.
 
-Save as - saves page as bitmap file.
-Source - displays source code of the HTML page.
-Panel - navigates through right, left and both panels.
-Add (web browser toolstrip) - adds view to the fast navigation view.
-Next (web browser toolstrip) - navigates in fast navigation mode (view).
-Menu - hides or displays menu.
-Folder component displays history of navigation in the listbox view. All visited pages are remembered and saved in the list. Later, navigation through saved pages is possible.
+*  Save as - saves page as bitmap file.
+* Source - displays source code of the HTML page.
+* Panel - navigates through right, left and both panels.
+* Add (web browser toolstrip) - adds view to the fast navigation view.
+* Next (web browser toolstrip) - navigates in fast navigation mode (view).
+* Menu - hides or displays menu.
+* Folder component displays history of navigation in the listbox view. All visited pages are remembered and saved in the list. Later, navigation through saved pages is possible.
 
 Webbrowser component view has been presented below
 
 [[images/wb.png]]
-
 
 
 

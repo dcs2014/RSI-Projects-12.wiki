@@ -13,11 +13,11 @@ Additionally, histrory of navigated pages and folders is maintained.
 
 Application GUI has the following structure
 
-upper toolstrip.
-Folder/Files paths.
-right panel.
-left panel.
-application statusbar.
+* upper toolstrip.
+* Folder/Files paths.
+* right panel - with tabbed webbrowser or CMD windows.
+* left panel - with Folders or Taskbar components.
+* application statusbar.
 
 The administration projects that are designed to extend and simplify command line usage. The application runs in two main modes
 

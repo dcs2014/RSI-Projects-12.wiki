@@ -44,8 +44,9 @@ Commandline component view after starting CMD window and executig dir command ha
 
 [[images/cmd.png]]
 
+In commanline mode, selection of required folder is possible, synchornization with commandline working directory may be peformed. Bolow, the CMD view with Folders view in left panel.
 
-
+[[images/fld.png]]
 
 ## Webbrowser component
 In browser mode, the navigation through internet sites is possible in tabbed enviroment. HTML page source viewer is appended, the component displays HTML source of the selected in web browser internet site. Additionaly, simple edition of the HTML page is possible by changing the source code.

@@ -36,3 +36,11 @@ Add (web browser toolstrip) - adds view to the fast navigation view.
 Next (web browser toolstrip) - navigates in fast navigation mode (view).
 Menu - hides or displays menu.
 Folder component displays history of navigation in the listbox view. All visited pages are remembered and saved in the list. Later, navigation through saved pages is possible.
+
+Webbrowser component view has been presented below
+
+
+
+
+
+

@@ -40,7 +40,14 @@ Taskbar component view has been presented below
 
 
 ## Folder tree component
-Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the histroy list that saves directories that were opened in the component.
+Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the history list that saves directories that were opened in the component.
+
+Folder tree component additionally can present two-panel directory structure, with two separate folders as presented below
+
+[[images/p2.png]]
+
+
+
 
 ## Commandline component
 After starting CMD utility, it is possible to run commands. CMD window starts after selecting proper button on the toolstrip. Command line working directory is synchronized with Folder/Files view. Command utility starts command line window (left button on toolstrip). Component has two panes

@@ -94,5 +94,9 @@ Navigate to the project folder (Visual Studio Solution)
 
 [[images/build-up.png]]
 
+Select solution file, open the file as shown below
+
+[[images/build-sel.png]]
+
 
 

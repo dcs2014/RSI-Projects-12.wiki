@@ -109,4 +109,7 @@ Select Build command as shown below
 [[images/build-bb.png]]
 
 
+Confirm solution build
+
+[[images/build-bbs.png]]
 

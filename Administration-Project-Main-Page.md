@@ -88,3 +88,11 @@ Webbrowser component view has been presented below
 Build component designed for rebuilding source projects (Visual Studio solutions). Main window displays folders and files, after navigating to the Visual Studio solution file, selecting file, solution is opened and then rebuilt. MS Build component view has been presented below with Administration Console Project recompiled and rebuilt.
 
 [[images/build.png]]
+
+
+Navigate to the project folder (Visual Studio Solution)
+
+[[images/build-up.png]]
+
+
+

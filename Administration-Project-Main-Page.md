@@ -99,4 +99,7 @@ Select solution file, open the file as shown below
 [[images/build-sel.png]]
 
 
+Change view to see solution files (items)
+
+[[images/build-vp.png]]
 

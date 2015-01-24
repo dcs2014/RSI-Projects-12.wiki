@@ -103,3 +103,10 @@ Change view to see solution files (items)
 
 [[images/build-vp.png]]
 
+
+Select Build command as shown below
+
+[[images/build-bb.png]]
+
+
+

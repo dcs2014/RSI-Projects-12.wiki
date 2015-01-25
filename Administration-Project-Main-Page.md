@@ -4,7 +4,7 @@ The administration projects that are designed from three main components
 - tabbed web browser component.
 - taskbar utility for launching executables and navigation through directory tree.
 - folder utility for navigation through directory structure,
-- build utility that rebuilds all sources from VisualStudio solution (will be appended).
+- build utility that rebuilds all sources from VisualStudio solution.
 
 Application main window has been presented below
 

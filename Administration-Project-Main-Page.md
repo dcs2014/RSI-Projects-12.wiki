@@ -113,3 +113,17 @@ Confirm solution build
 
 [[images/build-bbs.png]]
 
+
+##Solution Explorer Component
+
+The component after opening Visual Studio solution, lists all solution projects and items, the items are visible in the left panel of the Solution Explorer. When project file (for example cs file) is selected, its source code is displayed on the right panel. The workflow for the solution is presented below.
+
+Select Visual Studio solution file
+[[images/build-es.png]]
+
+
+
+
+
+
+

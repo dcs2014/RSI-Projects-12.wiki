@@ -123,7 +123,8 @@ Select Visual Studio solution file. In the next secion, solution for the Console
 
 
 After the solution has been opened, all the files are visible
+[[images/build-esf.png]]
+
+
+After the solution has been opened, all the files are visible
 [[images/build-esa.png]]
-
-
-

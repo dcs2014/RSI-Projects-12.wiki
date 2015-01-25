@@ -126,6 +126,10 @@ After the solution has been opened, all the files are visible
 [[images/build-esf.png]]
 
 
-After the solution has been opened, we select FormConsoleControlSample.cs. File content is dislayed on the right panel
+After the solution has been opened, we select FormConsoleControlSample.cs. File content is displayed on the right panel
 
 [[images/build-esa.png]]
+
+The source file (C#) structure is visible in the left panel tree node, all methods, fields, properties are ready to check after node FormConsoleControlSample expanding
+
+[[images/build-meth.png]]

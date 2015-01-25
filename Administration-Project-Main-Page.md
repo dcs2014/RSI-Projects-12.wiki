@@ -118,12 +118,12 @@ Confirm solution build
 
 The component after opening Visual Studio solution, lists all solution projects and items, the items are visible in the left panel of the Solution Explorer. When project file (for example cs file) is selected, its source code is displayed on the right panel. The workflow for the solution is presented below.
 
-Select Visual Studio solution file
+Select Visual Studio solution file. In the next secion, solution for the ConsoleSample has been chosen.
 [[images/build-es.png]]
 
 
-
-
+After the solution has been opened, all the files are visible
+[[images/build-esa.png]]
 
 
 

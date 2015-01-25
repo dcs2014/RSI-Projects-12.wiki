@@ -126,5 +126,6 @@ After the solution has been opened, all the files are visible
 [[images/build-esf.png]]
 
 
-After the solution has been opened, all the files are visible
+After the solution has been opened, we select FormConsoleControlSample.cs. File content is dislayed on the right panel
+
 [[images/build-esa.png]]

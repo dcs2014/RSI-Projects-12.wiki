@@ -30,17 +30,20 @@ The application stores the history of navigated pages and folders, that pages an
 In command line mode there are two views - taskbar view and folders view.
 
 ## Taskbar component
-Taskbar utility provides access to folder tree navigation with direct launching of executable files (it means exe, bat files).
-
-* selecting exe or bat files - runs these files.
+Taskbar utility provides access to folder tree navigation with direct launching of executable files (it means exe, bat files). Selecting exe or bat files - runs these files. The set of extensions may be changed. The files in the component panel are displayed with icon associated with the given file extension.
+Taskbar component has thee following actions
+* Prev - returns to the previous folder.
 * Up - navigation to the parent directory.
 * Synchronize - changes the CMD working directory to the folder selected in Folders/File component or Taskbar component.
+* FileFilter - adds or removes file extensions - files with selected extensions are displayd in the component.
 
 Taskbar component view has been presented below
 
 [[images/acp.png]]
 
+File extensions are selected - added or removed as shown below. The upper list displays all registered file associations, extensions are added to the lower list - files with these exetnsions are further displayed in the component.
 
+[[images/acps.png]]
 
 ## Folder tree component
 Folder view presents directory structure in Folders/Files windows, full navigation through directory tree is possible. Folder view has the history list that saves directories that were opened in the component.
